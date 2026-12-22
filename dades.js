@@ -11,7 +11,7 @@ const DADES = {
     {d:"2027-07-06", actes:[]},
     {d:"2027-07-07", actes:[]},
     {d:"2027-07-08", actes:[]},
-    {d:"2027-07-09", actes:[{ca:"Concert de cloenda, dins del cicle «Una Mar de Músiques»", es:"Concierto de clausura, dentro del ciclo «Una Mar de Músiques»"}]}
+    {d:"2027-07-09", actes:[{ca:"Concert de cloenda", es:"Concierto de clausura"}]}
   ],
 
   // Obres. Exemple: {obra:"Títol", autor:"Compositor", ca:"Obra de treball", es:"Obra de trabajo"}
